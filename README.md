@@ -1,1 +1,2 @@
 # eyeq-project
+This is my first github project repo
